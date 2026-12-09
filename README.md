@@ -2,6 +2,8 @@
 
 A console-based appointment system for hair salons, written in C.
 
+![Salon Reservation System screenshot](docs/screenshot.png)
+
 This was my first programming project. I built it to practice C fundamentals: arrays, strings, functions, and file I/O.
 
 ## Features
